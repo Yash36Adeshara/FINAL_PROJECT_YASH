@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the Game Boy Archive student microsite.">
+  <title>Contact | Game Boy Archive</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="header.js" defer></script>
+  <script src="footer.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <div id="site-header"></div>
+  <main class="page-main">
+    <section class="page-hero">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Have a question?<br>Let's talk.</h1>
+      <p>Send a message about the archive.</p>
+    </section>
+    <section class="contact-layout section">
+      <div>
+        <p class="eyebrow">Contact details</p>
+        <h2>We'd like to hear from you.</h2>
+        <div class="contact-detail"><strong>Project</strong><span>Game Boy Archive</span></div>
+        <div class="contact-detail"><strong>Location</strong><span>Barrie,On</span></div>
+      </div>
+      <form id="contact-form" class="contact-form">
+        <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required
+          minlength="2">
+        <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email"
+          required>
+        <label for="subject">Subject</label><input id="subject" name="subject" type="text" required>
+        <label for="message">Message</label><textarea id="message" name="message" rows="5" required
+          minlength="10"></textarea>
+        <button class="button" type="submit">Send message</button>
+        <p id="form-feedback" class="form-feedback" aria-live="polite">Demo form</p>
+      </form>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+
+</html>
